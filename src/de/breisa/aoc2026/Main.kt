@@ -1,6 +1,6 @@
 package de.breisa.aoc2026
 
-import com.github.ajalt.clikt.core.CliktCommand
+import com.github.ajalt.clikt.core.CoreCliktCommand
 import com.github.ajalt.clikt.core.main
 import com.github.ajalt.clikt.parameters.options.flag
 import com.github.ajalt.clikt.parameters.options.option
@@ -18,7 +18,7 @@ private val days = listOf(
     Day02(),
 )
 
-private class Aoc2026: CliktCommand() {
+private class Aoc2026: CoreCliktCommand() {
     val day by option("-d", "--day", help="Day to run").int().required().validate { d ->
         require(d in 1..12) { "day has to be in 1-12" }
         require(days.any { it.number == d }) { "day $d is not implemented" }
