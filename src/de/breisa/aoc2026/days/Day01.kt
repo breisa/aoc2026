@@ -1,6 +1,6 @@
 package de.breisa.aoc2026.days
 
-class Day01: Day<List<Int>, Int> {
+class Day01: Day<List<Int>, Int>(1) {
     override fun solveFirstPart(puzzle: List<Int>): Int =
         solve(puzzle, compareByDescending { it.value })
 
@@ -17,6 +17,6 @@ class Day01: Day<List<Int>, Int> {
             .reduce(Int::times)
     }
 
-    fun parsePuzzle(puzzle: String): List<Int> =
+    override fun parsePuzzle(puzzle: String): List<Int> =
         puzzle.lines().map(String::toInt)
 }
