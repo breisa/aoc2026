@@ -3,31 +3,10 @@ package de.breisa.aoc2026.days
 import org.junit.jupiter.api.Test
 import kotlin.test.assertEquals
 
-val EXAMPLE = """
-    57
-    57
-    55
-    57
-    76
-    78
-    57
-    45
-    43
-    78
-    43
-    76
-    43
-    78
-    57
-    45
-    57
-    76
-    43
-    43
-    76
-""".trimIndent()
-
 class Day01Test {
+    companion object {
+        private const val EXAMPLE = "57\n57\n55\n57\n76\n78\n57\n45\n43\n78\n43\n76\n43\n78\n57\n45\n57\n76\n43\n43\n76"
+    }
     private val day = Day01()
 
     @Test
