@@ -4,7 +4,7 @@ These are my solutions to the [Advent of Code](https://adventofcode.com/2026) pu
 Solutions:
 [01](src/de/breisa/aoc2026/days/Day01.kt)
 [02](src/de/breisa/aoc2026/days/Day02.kt)
-03
+[03](src/de/breisa/aoc2026/days/Day03.kt)
 04
 05
 06
