@@ -10,12 +10,14 @@ import com.github.ajalt.clikt.parameters.types.file
 import com.github.ajalt.clikt.parameters.types.int
 import de.breisa.aoc2026.days.Day01
 import de.breisa.aoc2026.days.Day02
+import de.breisa.aoc2026.days.Day03
 import kotlin.math.sqrt
 import kotlin.time.measureTime
 
 private val days = listOf(
     Day01(),
     Day02(),
+    Day03(),
 )
 
 private class Aoc2026: CoreCliktCommand() {
